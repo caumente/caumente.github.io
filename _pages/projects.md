@@ -1,42 +1,31 @@
 ---
+layout: archive
 permalink: /projects/
 title: "Projects"
 author_profile: true
+profile_styles: true
+hide_title: true
 redirect_from:
   - /projects.html
 ---
 
+## BTS U-Net {#data-driven-approach-for-brain-tumor-segmentation}
+{: .project-heading}
 
-## Data-driven approach for brain tumor segmentation
+A lightweight architecture for brain tumor segmentation in MRI. In the reported BraTS 2020 experiments, training time was 11.3–79.2% lower than for the four baseline architectures, with segmentation performance comparable to the strongest baseline. The study also explored whether classifying glioma type before segmentation could improve results.
 
-- **Description:** This work aims to propose a novel lightweight model to deal with brain tumor segmentation while decreasing the computational costs.
-- **Code:** [GitHub repo](https://github.com/caumente/brain_tumor_segmentation)
-- **Paper:** [BTS U-Net: A data-driven approach to brain tumor segmentation through deep learning](https://doi.org/10.1016/j.bspc.2025.107490)
-- **Main contributions:**
-  - We propose a novel efficient lightweight architecture that outperforms some of the most popular architectures previously used in biomedical image segmentation, such as U-Net or V-Net. Our model offers significantly lower training and computational requirements while achieving comparable performance.
-  - The study shows statistical differences between LGG and HGG, and suggests a potential shift in glioma segmentation strategies to optimize outcomes, especially for HGG tumors, the most aggressive ones.
-  - We prove that the brain tumor segmentation problem can be effectively approached in a 2-step way by first classifying the type of glioma between HGG and LGG, and then segmenting the MRI.
+[BTS U-Net code](https://github.com/caumente/brain_tumor_segmentation) · [BTS U-Net paper](https://doi.org/10.1016/j.bspc.2025.107490)
 
+## Multi-task learning for breast ultrasound {#multi-task-learning-breast-cancer-classification-and-segmentation}
+{: .project-heading}
 
-## Multi-task learning: breast cancer classification and segmentation
+A framework for segmenting and classifying breast lesions in ultrasound images. The repository includes model training and dataset preprocessing. The study compared joint and single-task training and produced Curated BUSI after identifying duplicate images and annotation inconsistencies.
 
-- **Description:** This project presents a novel multi-task framework designed to enhance the accuracy and efficiency of breast cancer diagnosis using ultrasound imaging.
-- **Code:** [GitHub repo](https://github.com/caumente/multi_task_breast_cancer)
-- **Paper:** [A multi-task framework for breast cancer segmentation and classification in ultrasound imaging](https://doi.org/10.1016/j.cmpb.2024.108540)
-- **Main contributions:**
-  - The multi-task framework significantly outperforms single-task approaches in terms of both segmentation and classification of breast cancer lesions.
-  - Comprehensive analysis and curation of the BUSI dataset ensure minimized biases and more reliable outcomes.
-  - The methodology showcases better generalization capabilities, crucial for clinical applications in breast cancer detection.
+[Multi-task learning code](https://github.com/caumente/multi_task_breast_cancer) · [Multi-task learning paper](https://doi.org/10.1016/j.cmpb.2024.108540) · [Curated BUSI dataset](https://doi.org/10.5281/zenodo.19047974)
 
+## AUDIT {#audit-analysis-and-evaluation-dashboard-of-artificial-intelligence-models}
+{: .project-heading}
 
-## AUDIT: Analysis and evaluation dashboard of Artificial Intelligence models 
+A Python library and interactive dashboard for evaluating segmentation models and MRI datasets. Use the dashboard to compare models, inspect individual cases and analyse changes in performance over time. The documentation includes installation instructions and tutorials for running analyses on your own data.
 
-- **Description:** This project presents a novel python library designed to evaluate AI segmentation models and MRI datasets.
-- **Code:** [GitHub repo](https://github.com/caumente/AUDIT)
-- **Paper:** [AUDIT: An open-source Python library for AI model evaluation with use cases in MRI brain tumor segmentation](https://doi.org/10.1016/j.cmpb.2025.108991)
-- **Main contributions:**
-  - Open-source Python library for evaluating medical image segmentation models and analyzing MRI datasets.
-  - Modular design inspired by modern deep learning frameworks to support integration with external libraries.
-  - Extracts multiple features, including statistical, textural, spatial, and tumor-specific characteristics.
-  - Includes an interactive web application for dynamic data exploration and visualization.
-  - Supports statistical testing, longitudinal analysis, and subject-level bias analysis.
+[AUDIT documentation](https://caumente.github.io/AUDIT/) · [AUDIT code](https://github.com/caumente/AUDIT) · [AUDIT paper](https://doi.org/10.1016/j.cmpb.2025.108991)

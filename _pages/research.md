@@ -1,7 +1,9 @@
 ---
+layout: archive
 permalink: /research/
 title: "Research motivation"
 author_profile: true
+profile_styles: true
 redirect_from:
   - /research.html
 ---
@@ -63,8 +65,7 @@ longitudinal performance assessment, and enables visualization of potential data
 - **C. Aumente-Maestro**, M. Müller, B. Remeseiro, J. Díez, M. Reyes, [AUDIT: An open-source Python library for AI model evaluation with use cases in MRI brain tumor segmentation](https://doi.org/10.1016/j.cmpb.2025.108991), Available at Computer Methods and Programs in Biomedicine - Elsevier Journal
 
 
-Research ethics
-======
+## Research ethics
 
 I strongly believe in:
 

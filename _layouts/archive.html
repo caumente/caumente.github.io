@@ -15,9 +15,9 @@ layout: default
 <div id="main" role="main">
   {% include sidebar.html %}
 
-  <div class="archive">
+  <div class="archive{% if page.profile_styles %} profile{% endif %}">
     {% unless page.header.overlay_color or page.header.overlay_image %}
-      <h1 class="page__title">{{ page.title }}</h1>
+      <h1 class="page__title{% if page.hide_title %} visually-hidden{% endif %}">{{ page.title }}</h1>
     {% endunless %}
     {{ content }}
   </div>
